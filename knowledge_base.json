@@ -1,0 +1,30 @@
+{
+  "company": "CloudNine SaaS",
+  "last_updated": "2026-10-14",
+  "articles": [
+    {
+      "id": "KB-01",
+      "title": "Pricing and Plans",
+      "category": "Pricing",
+      "content": "Starter Plan: $49/month (up to 5 users, 10GB storage, email support). Growth Plan: $199/month (up to 25 users, 100GB storage, priority chat + API access). Enterprise Plan: Custom pricing starting at $799/month (unlimited users, SSO, dedicated SLA). Annual billing saves 20%."
+    },
+    {
+      "id": "KB-02",
+      "title": "Refund and Cancellation Policy",
+      "category": "Policies",
+      "content": "Monthly plans can be canceled anytime before the next billing cycle; no partial-month refunds. Annual plans have a 14-day full refund window from purchase date. Refunds over $500 require billing manager approval."
+    },
+    {
+      "id": "KB-03",
+      "title": "API Rate Limits and Webhooks (v2.4 Update)",
+      "category": "How-To & Product",
+      "content": "As of v2.4 (Oct 2026), Growth plan API limit is 120 requests/minute (increased from 60). Enterprise is 600 requests/minute. Webhooks support HMAC-SHA256 signature verification via X-CloudNine-Signature header."
+    },
+    {
+      "id": "KB-04",
+      "title": "Data Security and Compliance",
+      "category": "Policies",
+      "content": "All customer data is encrypted at rest (AES-256) and in transit (TLS 1.3). CloudNine is SOC 2 Type II certified and GDPR compliant. Custom HIPAA BAA is available only on Enterprise plans."
+    }
+  ]
+}
